@@ -1,7 +1,7 @@
 # rnn-sysid: RL vs supervised motor controllers
 
-Code for the RL-vs-supervised report and the follow-up experiments
-(sensory delay, sensory noise, equal-settings learner series, seed-batched PPO trainer). GRU-64 networks control a
+Code for the paper "Reinforcement Learning vs. Supervised Motor Controllers: Identifiability Under Sensorimotor
+Mismatch and Algorithmic Origins". GRU-64 networks control a
 two-joint, six-muscle arm (MotorNet-style, simulated in MJX) on random reaches after Codol et al.; RL networks are
 trained with recurrent PPO (brax), supervised networks with backpropagation through the arm.
 
@@ -39,19 +39,15 @@ Run JAX on a GPU node (`python -m pytest tests` for the test suite).
   scripts that produce them).
 - `jobs/` — SLURM scripts and task lists (one line of trainer arguments per array task).
 
-## Figures → scripts
-| figure | script |
+## Paper figures → scripts
+| paper | script |
 |---|---|
-| Fig 1 | `report/paper_figs/fig1.py` |
-| Fig 2 (heavier arm, push response) | `report/paper_figs/fig2.py` |
-| Fig 2 variant, x1-only library | `report/paper_figs/fig2_x1_library.py` |
-| Fig 3 (action noise, learner series) | `report/paper_figs/fig3.py`, `fig3c_vs_reward.py` |
-| Fig 4 (clipping) | `report/paper_figs/fig4.py`, `fig4_clipping_where.py` |
-| Fig 6 (equal-settings series) | `report/paper_figs/fig6_equal_settings.py`, `fig6_updates.py` (`report/exp54_updates.py`) |
-| Sensory delay | `scripts/exp55_delay.py` → `report/paper_figs/fig2_delay.py --summary results/motornet/exp55/r2/summary_r5_d10u60k_30_vs_new_nodelay.json --name fig2_delay_10u60k_30_newnd --delays 10,30`; `scripts/exp55_freqresp.py`, `scripts/exp55_dynamics.py` |
-| Matched networks, Fig 2 rerun | `scripts/exp56_fig2_retrained.py` → `report/paper_figs/fig2_retrained.py` |
-| Sensory noise | `scripts/exp57_sensory_noise.py` → `report/paper_figs/fig3_sensory_noise.py` |
-| Seed-batched PPO trainer check | `scripts/exp58_equivalence.py` |
+| Fig 1 (cohorts, stability, point mass) | `report/paper_figs/fig1.py` |
+| Fig 2 (heavier-arm mismatch) | `report/paper_figs/fig2.py` |
+| Fig 3 (sensory delay) | `scripts/exp55_delay.py` → `report/paper_figs/fig2_delay.py --summary results/motornet/exp55/r2/summary_r5_d10u60k_30_vs_new_nodelay.json --name fig2_delay_10u60k_30_newnd --delays 10,30`; stability follow-up `scripts/exp55_dynamics.py` |
+| Figs 4–5 (motor noise, baseline PPO ladder) | `report/paper_figs/fig3.py` (panels A and B) |
+| Section 4.4 (sensory noise) | `scripts/exp57_sensory_noise.py` → `report/paper_figs/fig3_sensory_noise.py` |
+| Fig 6 (equal-settings pilot) | `report/exp54_ckpt.py` → `report/paper_figs/fig6_equal_settings.py` |
 
 Each figure script's docstring lists the result files it reads and the scripts that produce them. Typical pipeline:
 train with `jobs/arm_tasks.sbatch` (or `jobs/ppo_vmap_train.sbatch`) and a `jobs/tasks_*.txt` file (one line of trainer

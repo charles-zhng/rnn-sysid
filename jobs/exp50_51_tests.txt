@@ -1,4 +1,0 @@
-python -m pytest -q -p no:cacheprovider --basetemp=${SCRATCH_DIR:-$PWD/scratch}/pytest_tmp/exp51 tests/test_exp51_split_lr.py
-python -m pytest -q -p no:cacheprovider --basetemp=${SCRATCH_DIR:-$PWD/scratch}/pytest_tmp/exp50 tests/test_exp50_critic_baseline.py
-python -m pytest -q -p no:cacheprovider --basetemp=${SCRATCH_DIR:-$PWD/scratch}/pytest_tmp/pg tests/test_train_pg.py
-python -m pytest -q -p no:cacheprovider --basetemp=${SCRATCH_DIR:-$PWD/scratch}/pytest_tmp/ss tests/test_small_step.py tests/test_ladder_defaults.py

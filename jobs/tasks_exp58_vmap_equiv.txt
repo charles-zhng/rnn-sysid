@@ -1,1 +1,0 @@
---seeds 100-107 --total-steps 6000000000 --entropy-final 0 --ppo entropy_final=0.001 --codol-init project --regime-suffix=-vmap
