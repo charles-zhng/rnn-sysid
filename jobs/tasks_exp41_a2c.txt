@@ -1,0 +1,16 @@
+-m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --codol-init project --fixed-std 0.2 --a2c --ppo entropy_final=0.001 learning_rate=3e-3 --seed 0
+-m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --codol-init project --fixed-std 0.2 --a2c --ppo entropy_final=0.001 learning_rate=3e-3 --seed 1
+-m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --codol-init project --fixed-std 0.2 --a2c --ppo entropy_final=0.001 learning_rate=3e-3 --seed 2
+-m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --codol-init project --fixed-std 0.2 --a2c --ppo entropy_final=0.001 learning_rate=3e-3 --seed 3
+-m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --codol-init project --fixed-std 0.2 --a2c --ppo entropy_final=0.001 learning_rate=3e-3 --seed 4
+-m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --codol-init project --fixed-std 0.2 --a2c --ppo entropy_final=0.001 learning_rate=3e-3 --seed 5
+-m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --codol-init project --fixed-std 0.2 --a2c --ppo entropy_final=0.001 learning_rate=3e-3 --seed 6
+-m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --codol-init project --fixed-std 0.2 --a2c --ppo entropy_final=0.001 learning_rate=3e-3 --seed 7
+-m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --codol-init project --fixed-std 0.2 --a2c --ppo entropy_final=0.001 learning_rate=3e-3 --seed 8
+-m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --codol-init project --fixed-std 0.2 --a2c --ppo entropy_final=0.001 learning_rate=3e-3 --seed 9
+-m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --codol-init project --fixed-std 0.2 --a2c --ppo entropy_final=0.001 learning_rate=3e-3 --seed 10
+-m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --codol-init project --fixed-std 0.2 --a2c --ppo entropy_final=0.001 learning_rate=3e-3 --seed 11
+-m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --codol-init project --fixed-std 0.2 --a2c --ppo entropy_final=0.001 learning_rate=3e-3 --seed 12
+-m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --codol-init project --fixed-std 0.2 --a2c --ppo entropy_final=0.001 learning_rate=3e-3 --seed 13
+-m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --codol-init project --fixed-std 0.2 --a2c --ppo entropy_final=0.001 learning_rate=3e-3 --seed 14
+-m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --codol-init project --fixed-std 0.2 --a2c --ppo entropy_final=0.001 learning_rate=3e-3 --seed 15

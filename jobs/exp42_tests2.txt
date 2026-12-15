@@ -1,0 +1,1 @@
+python -m pytest tests/test_clip_series.py -q -s -k logging

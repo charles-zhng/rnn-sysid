@@ -1,0 +1,8 @@
+-m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --ppo entropy_final=0.001 --codol-init project --log-policy-change --seed 0 --tag _diag
+-m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --ppo entropy_final=0.001 --codol-init project --log-policy-change --seed 1 --tag _diag
+-m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --ppo entropy_final=0.001 --codol-init project --log-policy-change --seed 2 --tag _diag
+-m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --ppo entropy_final=0.001 --codol-init project --log-policy-change --seed 3 --tag _diag
+-m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --ppo entropy_final=0.001 --codol-init project --log-policy-change --seed 4 --tag _diag
+-m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --ppo entropy_final=0.001 --codol-init project --log-policy-change --seed 5 --tag _diag
+-m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --ppo entropy_final=0.001 --codol-init project --log-policy-change --seed 6 --tag _diag
+-m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --ppo entropy_final=0.001 --codol-init project --log-policy-change --seed 7 --tag _diag

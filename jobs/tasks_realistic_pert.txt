@@ -1,0 +1,12 @@
+experiments/exp5_realistic.py --mode perturbation --size 64 --seed 0
+experiments/exp5_realistic.py --mode perturbation --size 64 --seed 1
+experiments/exp5_realistic.py --mode perturbation --size 64 --seed 2
+experiments/exp5_realistic.py --mode perturbation --size 256 --seed 20
+experiments/exp5_realistic.py --mode perturbation --size 256 --seed 21
+experiments/exp5_realistic.py --mode perturbation --size 256 --seed 22
+experiments/exp5_realistic.py --mode perturbation --size 64 --seed 0 --regime base-ac0.001 --no-hybrid --perts force:1,cursor+force:0
+experiments/exp5_realistic.py --mode perturbation --size 64 --seed 1 --regime base-ac0.001 --no-hybrid --perts force:1,cursor+force:0
+experiments/exp5_realistic.py --mode perturbation --size 64 --seed 2 --regime base-ac0.001 --no-hybrid --perts force:1,cursor+force:0
+experiments/exp5_realistic.py --mode perturbation --size 64 --seed 0 --regime base-ac0.1 --no-hybrid --perts force:1,cursor+force:0
+experiments/exp5_realistic.py --mode perturbation --size 64 --seed 1 --regime base-ac0.1 --no-hybrid --perts force:1,cursor+force:0
+experiments/exp5_realistic.py --mode perturbation --size 64 --seed 2 --regime base-ac0.1 --no-hybrid --perts force:1,cursor+force:0

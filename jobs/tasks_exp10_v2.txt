@@ -1,0 +1,17 @@
+experiments/exp10_transfer.py --size 64 --regime base --seed 0
+experiments/exp10_transfer.py --size 64 --regime base --seed 1
+experiments/exp10_transfer.py --size 64 --regime base --seed 2
+experiments/exp10_transfer.py --size 64 --regime lowfb --seed 0
+experiments/exp10_transfer.py --size 64 --regime lowfb --seed 1
+experiments/exp10_transfer.py --size 64 --regime lowfb --seed 2
+experiments/exp10_transfer.py --size 64 --regime highfb --seed 0
+experiments/exp10_transfer.py --size 64 --regime highfb --seed 1
+experiments/exp10_transfer.py --size 64 --regime highfb --seed 2
+experiments/exp10_transfer.py --size 256 --regime base --seed 20
+experiments/exp10_transfer.py --size 256 --regime base --seed 21
+experiments/exp10_transfer.py --size 256 --regime base --seed 22
+experiments/exp10_transfer.py --size 256 --regime lowfb --seed 20
+experiments/exp10_transfer.py --size 256 --regime lowfb --seed 22
+experiments/exp10_transfer.py --size 256 --regime highfb --seed 20
+experiments/exp10_transfer.py --size 256 --regime highfb --seed 21
+experiments/exp10_transfer.py --size 256 --regime highfb --seed 22

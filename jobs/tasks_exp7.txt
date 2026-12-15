@@ -1,0 +1,6 @@
+experiments/exp7_natural.py --size 64 --regime base --seed 0
+experiments/exp7_natural.py --size 64 --regime lowfb --seed 0
+experiments/exp7_natural.py --size 64 --regime highfb --seed 0
+experiments/exp7_natural.py --size 256 --regime base --seed 20
+experiments/exp7_natural.py --size 256 --regime lowfb --seed 20
+experiments/exp7_natural.py --size 256 --regime highfb --seed 20

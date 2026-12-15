@@ -1,0 +1,2 @@
+-m rnn_sysid.train_pg --seeds 0-7 --fixed-std 0.2 --batch 1024 --total-steps 48e9 --lr 1e-3 --critic-baseline
+-m rnn_sysid.train_pg --seeds 8-15 --fixed-std 0.2 --batch 1024 --total-steps 48e9 --lr 1e-3 --critic-baseline

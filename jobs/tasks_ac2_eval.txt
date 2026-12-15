@@ -1,0 +1,20 @@
+experiments/exp5_realistic.py --mode perturbation --size 64 --seed 3 --regime base-ac0.001 --no-hybrid --perts cursor+force:0
+experiments/exp11_objective.py --stage gain --regime base-ac0.001 --seed 3
+experiments/exp5_realistic.py --mode perturbation --size 64 --seed 4 --regime base-ac0.001 --no-hybrid --perts cursor+force:0
+experiments/exp11_objective.py --stage gain --regime base-ac0.001 --seed 4
+experiments/exp5_realistic.py --mode perturbation --size 64 --seed 5 --regime base-ac0.001 --no-hybrid --perts cursor+force:0
+experiments/exp11_objective.py --stage gain --regime base-ac0.001 --seed 5
+experiments/exp5_realistic.py --mode perturbation --size 64 --seed 6 --regime base-ac0.001 --no-hybrid --perts cursor+force:0
+experiments/exp11_objective.py --stage gain --regime base-ac0.001 --seed 6
+experiments/exp5_realistic.py --mode perturbation --size 64 --seed 7 --regime base-ac0.001 --no-hybrid --perts cursor+force:0
+experiments/exp11_objective.py --stage gain --regime base-ac0.001 --seed 7
+experiments/exp5_realistic.py --mode perturbation --size 64 --seed 3 --regime base-ac0.1 --no-hybrid --perts cursor+force:0
+experiments/exp11_objective.py --stage gain --regime base-ac0.1 --seed 3
+experiments/exp5_realistic.py --mode perturbation --size 64 --seed 4 --regime base-ac0.1 --no-hybrid --perts cursor+force:0
+experiments/exp11_objective.py --stage gain --regime base-ac0.1 --seed 4
+experiments/exp5_realistic.py --mode perturbation --size 64 --seed 5 --regime base-ac0.1 --no-hybrid --perts cursor+force:0
+experiments/exp11_objective.py --stage gain --regime base-ac0.1 --seed 5
+experiments/exp5_realistic.py --mode perturbation --size 64 --seed 6 --regime base-ac0.1 --no-hybrid --perts cursor+force:0
+experiments/exp11_objective.py --stage gain --regime base-ac0.1 --seed 6
+experiments/exp5_realistic.py --mode perturbation --size 64 --seed 7 --regime base-ac0.1 --no-hybrid --perts cursor+force:0
+experiments/exp11_objective.py --stage gain --regime base-ac0.1 --seed 7

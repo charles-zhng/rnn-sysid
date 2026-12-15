@@ -1,0 +1,3 @@
+python -m pytest -q -p no:cacheprovider --basetemp=$TMPDIR/exp52_tests -s tests/test_exp52_sussillo.py tests/test_train_supervised.py
+python -m rnn_sysid.train_variants --task codol --regime base --total-steps 62914560 --entropy-final 0 --ppo entropy_final=0.001 num_evals=31 --codol-init project --seed 0 --reg-measure --regime-suffix=-susmeasure --tag _measure
+python -m rnn_sysid.train_variants --task codol --regime base --total-steps 62914560 --entropy-final 0 --ppo entropy_final=0.001 num_evals=31 --codol-init project --seed 1 --reg-measure --regime-suffix=-susmeasure --tag _measure

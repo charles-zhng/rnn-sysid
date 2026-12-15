@@ -1,0 +1,20 @@
+-m rnn_sysid.train_supervised --task codol --regime base --seeds 0-15 --updates 30000 --eval-every 100 --ckpt-every 1000 --batch 256 --lr 1e-3 --trial-clip 10 --codol-init paper
+-m rnn_sysid.train_supervised --task codol --regime base --seeds 0-15 --updates 30000 --eval-every 100 --ckpt-every 1000 --batch 256 --lr 1e-3 --trial-clip 10 --codol-init paper --command-noise 0.2
+-m rnn_sysid.train_supervised --task codol --regime base --seeds 0-15 --updates 30000 --eval-every 100 --ckpt-every 1000 --batch 256 --lr 1e-3 --trial-clip 10 --codol-init paper --command-noise 0.4
+-m rnn_sysid.train_supervised --task codol --regime base --seeds 0-15 --updates 30000 --eval-every 100 --ckpt-every 1000 --batch 256 --lr 1e-3 --trial-clip 10 --codol-init paper --command-noise 0.7
+-m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --ppo entropy_final=0.001 --codol-init project --seed 0
+-m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --ppo entropy_final=0.001 --codol-init project --seed 1
+-m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --ppo entropy_final=0.001 --codol-init project --seed 2
+-m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --ppo entropy_final=0.001 --codol-init project --seed 3
+-m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --ppo entropy_final=0.001 --codol-init project --seed 4
+-m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --ppo entropy_final=0.001 --codol-init project --seed 5
+-m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --ppo entropy_final=0.001 --codol-init project --seed 6
+-m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --ppo entropy_final=0.001 --codol-init project --seed 7
+-m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --ppo entropy_final=0.001 --codol-init project --seed 8
+-m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --ppo entropy_final=0.001 --codol-init project --seed 9
+-m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --ppo entropy_final=0.001 --codol-init project --seed 10
+-m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --ppo entropy_final=0.001 --codol-init project --seed 11
+-m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --ppo entropy_final=0.001 --codol-init project --seed 12
+-m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --ppo entropy_final=0.001 --codol-init project --seed 13
+-m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --ppo entropy_final=0.001 --codol-init project --seed 14
+-m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --ppo entropy_final=0.001 --codol-init project --seed 15

@@ -1,0 +1,160 @@
+experiments/exp34b_noise_dose.py --regime base --seed 0 --angle 0.0025 --hand 0.00075 --tag angle0.0025
+experiments/exp34b_noise_dose.py --regime base --seed 1 --angle 0.0025 --hand 0.00075 --tag angle0.0025
+experiments/exp34b_noise_dose.py --regime base --seed 2 --angle 0.0025 --hand 0.00075 --tag angle0.0025
+experiments/exp34b_noise_dose.py --regime base --seed 3 --angle 0.0025 --hand 0.00075 --tag angle0.0025
+experiments/exp34b_noise_dose.py --regime base --seed 4 --angle 0.0025 --hand 0.00075 --tag angle0.0025
+experiments/exp34b_noise_dose.py --regime base --seed 5 --angle 0.0025 --hand 0.00075 --tag angle0.0025
+experiments/exp34b_noise_dose.py --regime base --seed 6 --angle 0.0025 --hand 0.00075 --tag angle0.0025
+experiments/exp34b_noise_dose.py --regime base --seed 7 --angle 0.0025 --hand 0.00075 --tag angle0.0025
+experiments/exp34b_noise_dose.py --regime base --seed 8 --angle 0.0025 --hand 0.00075 --tag angle0.0025
+experiments/exp34b_noise_dose.py --regime base --seed 9 --angle 0.0025 --hand 0.00075 --tag angle0.0025
+experiments/exp34b_noise_dose.py --regime base --seed 10 --angle 0.0025 --hand 0.00075 --tag angle0.0025
+experiments/exp34b_noise_dose.py --regime base --seed 11 --angle 0.0025 --hand 0.00075 --tag angle0.0025
+experiments/exp34b_noise_dose.py --regime base --seed 12 --angle 0.0025 --hand 0.00075 --tag angle0.0025
+experiments/exp34b_noise_dose.py --regime base --seed 13 --angle 0.0025 --hand 0.00075 --tag angle0.0025
+experiments/exp34b_noise_dose.py --regime base --seed 14 --angle 0.0025 --hand 0.00075 --tag angle0.0025
+experiments/exp34b_noise_dose.py --regime base --seed 15 --angle 0.0025 --hand 0.00075 --tag angle0.0025
+experiments/exp34b_noise_dose.py --regime highfb --seed 0 --angle 0.0025 --hand 0.00075 --tag angle0.0025
+experiments/exp34b_noise_dose.py --regime highfb --seed 1 --angle 0.0025 --hand 0.00075 --tag angle0.0025
+experiments/exp34b_noise_dose.py --regime highfb --seed 2 --angle 0.0025 --hand 0.00075 --tag angle0.0025
+experiments/exp34b_noise_dose.py --regime highfb --seed 3 --angle 0.0025 --hand 0.00075 --tag angle0.0025
+experiments/exp34b_noise_dose.py --regime highfb --seed 4 --angle 0.0025 --hand 0.00075 --tag angle0.0025
+experiments/exp34b_noise_dose.py --regime highfb --seed 5 --angle 0.0025 --hand 0.00075 --tag angle0.0025
+experiments/exp34b_noise_dose.py --regime highfb --seed 6 --angle 0.0025 --hand 0.00075 --tag angle0.0025
+experiments/exp34b_noise_dose.py --regime highfb --seed 7 --angle 0.0025 --hand 0.00075 --tag angle0.0025
+experiments/exp34b_noise_dose.py --regime highfb --seed 8 --angle 0.0025 --hand 0.00075 --tag angle0.0025
+experiments/exp34b_noise_dose.py --regime highfb --seed 9 --angle 0.0025 --hand 0.00075 --tag angle0.0025
+experiments/exp34b_noise_dose.py --regime highfb --seed 10 --angle 0.0025 --hand 0.00075 --tag angle0.0025
+experiments/exp34b_noise_dose.py --regime highfb --seed 11 --angle 0.0025 --hand 0.00075 --tag angle0.0025
+experiments/exp34b_noise_dose.py --regime highfb --seed 12 --angle 0.0025 --hand 0.00075 --tag angle0.0025
+experiments/exp34b_noise_dose.py --regime highfb --seed 13 --angle 0.0025 --hand 0.00075 --tag angle0.0025
+experiments/exp34b_noise_dose.py --regime highfb --seed 14 --angle 0.0025 --hand 0.00075 --tag angle0.0025
+experiments/exp34b_noise_dose.py --regime highfb --seed 15 --angle 0.0025 --hand 0.00075 --tag angle0.0025
+experiments/exp34b_noise_dose.py --regime base --seed 0 --angle 0.005 --hand 0.0015 --tag angle0.005
+experiments/exp34b_noise_dose.py --regime base --seed 1 --angle 0.005 --hand 0.0015 --tag angle0.005
+experiments/exp34b_noise_dose.py --regime base --seed 2 --angle 0.005 --hand 0.0015 --tag angle0.005
+experiments/exp34b_noise_dose.py --regime base --seed 3 --angle 0.005 --hand 0.0015 --tag angle0.005
+experiments/exp34b_noise_dose.py --regime base --seed 4 --angle 0.005 --hand 0.0015 --tag angle0.005
+experiments/exp34b_noise_dose.py --regime base --seed 5 --angle 0.005 --hand 0.0015 --tag angle0.005
+experiments/exp34b_noise_dose.py --regime base --seed 6 --angle 0.005 --hand 0.0015 --tag angle0.005
+experiments/exp34b_noise_dose.py --regime base --seed 7 --angle 0.005 --hand 0.0015 --tag angle0.005
+experiments/exp34b_noise_dose.py --regime base --seed 8 --angle 0.005 --hand 0.0015 --tag angle0.005
+experiments/exp34b_noise_dose.py --regime base --seed 9 --angle 0.005 --hand 0.0015 --tag angle0.005
+experiments/exp34b_noise_dose.py --regime base --seed 10 --angle 0.005 --hand 0.0015 --tag angle0.005
+experiments/exp34b_noise_dose.py --regime base --seed 11 --angle 0.005 --hand 0.0015 --tag angle0.005
+experiments/exp34b_noise_dose.py --regime base --seed 12 --angle 0.005 --hand 0.0015 --tag angle0.005
+experiments/exp34b_noise_dose.py --regime base --seed 13 --angle 0.005 --hand 0.0015 --tag angle0.005
+experiments/exp34b_noise_dose.py --regime base --seed 14 --angle 0.005 --hand 0.0015 --tag angle0.005
+experiments/exp34b_noise_dose.py --regime base --seed 15 --angle 0.005 --hand 0.0015 --tag angle0.005
+experiments/exp34b_noise_dose.py --regime highfb --seed 0 --angle 0.005 --hand 0.0015 --tag angle0.005
+experiments/exp34b_noise_dose.py --regime highfb --seed 1 --angle 0.005 --hand 0.0015 --tag angle0.005
+experiments/exp34b_noise_dose.py --regime highfb --seed 2 --angle 0.005 --hand 0.0015 --tag angle0.005
+experiments/exp34b_noise_dose.py --regime highfb --seed 3 --angle 0.005 --hand 0.0015 --tag angle0.005
+experiments/exp34b_noise_dose.py --regime highfb --seed 4 --angle 0.005 --hand 0.0015 --tag angle0.005
+experiments/exp34b_noise_dose.py --regime highfb --seed 5 --angle 0.005 --hand 0.0015 --tag angle0.005
+experiments/exp34b_noise_dose.py --regime highfb --seed 6 --angle 0.005 --hand 0.0015 --tag angle0.005
+experiments/exp34b_noise_dose.py --regime highfb --seed 7 --angle 0.005 --hand 0.0015 --tag angle0.005
+experiments/exp34b_noise_dose.py --regime highfb --seed 8 --angle 0.005 --hand 0.0015 --tag angle0.005
+experiments/exp34b_noise_dose.py --regime highfb --seed 9 --angle 0.005 --hand 0.0015 --tag angle0.005
+experiments/exp34b_noise_dose.py --regime highfb --seed 10 --angle 0.005 --hand 0.0015 --tag angle0.005
+experiments/exp34b_noise_dose.py --regime highfb --seed 11 --angle 0.005 --hand 0.0015 --tag angle0.005
+experiments/exp34b_noise_dose.py --regime highfb --seed 12 --angle 0.005 --hand 0.0015 --tag angle0.005
+experiments/exp34b_noise_dose.py --regime highfb --seed 13 --angle 0.005 --hand 0.0015 --tag angle0.005
+experiments/exp34b_noise_dose.py --regime highfb --seed 14 --angle 0.005 --hand 0.0015 --tag angle0.005
+experiments/exp34b_noise_dose.py --regime highfb --seed 15 --angle 0.005 --hand 0.0015 --tag angle0.005
+experiments/exp34b_noise_dose.py --regime base --seed 0 --angle 0.01 --hand 0.003 --tag angle0.01
+experiments/exp34b_noise_dose.py --regime base --seed 1 --angle 0.01 --hand 0.003 --tag angle0.01
+experiments/exp34b_noise_dose.py --regime base --seed 2 --angle 0.01 --hand 0.003 --tag angle0.01
+experiments/exp34b_noise_dose.py --regime base --seed 3 --angle 0.01 --hand 0.003 --tag angle0.01
+experiments/exp34b_noise_dose.py --regime base --seed 4 --angle 0.01 --hand 0.003 --tag angle0.01
+experiments/exp34b_noise_dose.py --regime base --seed 5 --angle 0.01 --hand 0.003 --tag angle0.01
+experiments/exp34b_noise_dose.py --regime base --seed 6 --angle 0.01 --hand 0.003 --tag angle0.01
+experiments/exp34b_noise_dose.py --regime base --seed 7 --angle 0.01 --hand 0.003 --tag angle0.01
+experiments/exp34b_noise_dose.py --regime base --seed 8 --angle 0.01 --hand 0.003 --tag angle0.01
+experiments/exp34b_noise_dose.py --regime base --seed 9 --angle 0.01 --hand 0.003 --tag angle0.01
+experiments/exp34b_noise_dose.py --regime base --seed 10 --angle 0.01 --hand 0.003 --tag angle0.01
+experiments/exp34b_noise_dose.py --regime base --seed 11 --angle 0.01 --hand 0.003 --tag angle0.01
+experiments/exp34b_noise_dose.py --regime base --seed 12 --angle 0.01 --hand 0.003 --tag angle0.01
+experiments/exp34b_noise_dose.py --regime base --seed 13 --angle 0.01 --hand 0.003 --tag angle0.01
+experiments/exp34b_noise_dose.py --regime base --seed 14 --angle 0.01 --hand 0.003 --tag angle0.01
+experiments/exp34b_noise_dose.py --regime base --seed 15 --angle 0.01 --hand 0.003 --tag angle0.01
+experiments/exp34b_noise_dose.py --regime highfb --seed 0 --angle 0.01 --hand 0.003 --tag angle0.01
+experiments/exp34b_noise_dose.py --regime highfb --seed 1 --angle 0.01 --hand 0.003 --tag angle0.01
+experiments/exp34b_noise_dose.py --regime highfb --seed 2 --angle 0.01 --hand 0.003 --tag angle0.01
+experiments/exp34b_noise_dose.py --regime highfb --seed 3 --angle 0.01 --hand 0.003 --tag angle0.01
+experiments/exp34b_noise_dose.py --regime highfb --seed 4 --angle 0.01 --hand 0.003 --tag angle0.01
+experiments/exp34b_noise_dose.py --regime highfb --seed 5 --angle 0.01 --hand 0.003 --tag angle0.01
+experiments/exp34b_noise_dose.py --regime highfb --seed 6 --angle 0.01 --hand 0.003 --tag angle0.01
+experiments/exp34b_noise_dose.py --regime highfb --seed 7 --angle 0.01 --hand 0.003 --tag angle0.01
+experiments/exp34b_noise_dose.py --regime highfb --seed 8 --angle 0.01 --hand 0.003 --tag angle0.01
+experiments/exp34b_noise_dose.py --regime highfb --seed 9 --angle 0.01 --hand 0.003 --tag angle0.01
+experiments/exp34b_noise_dose.py --regime highfb --seed 10 --angle 0.01 --hand 0.003 --tag angle0.01
+experiments/exp34b_noise_dose.py --regime highfb --seed 11 --angle 0.01 --hand 0.003 --tag angle0.01
+experiments/exp34b_noise_dose.py --regime highfb --seed 12 --angle 0.01 --hand 0.003 --tag angle0.01
+experiments/exp34b_noise_dose.py --regime highfb --seed 13 --angle 0.01 --hand 0.003 --tag angle0.01
+experiments/exp34b_noise_dose.py --regime highfb --seed 14 --angle 0.01 --hand 0.003 --tag angle0.01
+experiments/exp34b_noise_dose.py --regime highfb --seed 15 --angle 0.01 --hand 0.003 --tag angle0.01
+experiments/exp34b_noise_dose.py --regime base --seed 0 --angle 0.005 --hand 0.0015 --meas-offset 1 --tag angle0.005rep
+experiments/exp34b_noise_dose.py --regime base --seed 1 --angle 0.005 --hand 0.0015 --meas-offset 1 --tag angle0.005rep
+experiments/exp34b_noise_dose.py --regime base --seed 2 --angle 0.005 --hand 0.0015 --meas-offset 1 --tag angle0.005rep
+experiments/exp34b_noise_dose.py --regime base --seed 3 --angle 0.005 --hand 0.0015 --meas-offset 1 --tag angle0.005rep
+experiments/exp34b_noise_dose.py --regime base --seed 4 --angle 0.005 --hand 0.0015 --meas-offset 1 --tag angle0.005rep
+experiments/exp34b_noise_dose.py --regime base --seed 5 --angle 0.005 --hand 0.0015 --meas-offset 1 --tag angle0.005rep
+experiments/exp34b_noise_dose.py --regime base --seed 6 --angle 0.005 --hand 0.0015 --meas-offset 1 --tag angle0.005rep
+experiments/exp34b_noise_dose.py --regime base --seed 7 --angle 0.005 --hand 0.0015 --meas-offset 1 --tag angle0.005rep
+experiments/exp34b_noise_dose.py --regime base --seed 8 --angle 0.005 --hand 0.0015 --meas-offset 1 --tag angle0.005rep
+experiments/exp34b_noise_dose.py --regime base --seed 9 --angle 0.005 --hand 0.0015 --meas-offset 1 --tag angle0.005rep
+experiments/exp34b_noise_dose.py --regime base --seed 10 --angle 0.005 --hand 0.0015 --meas-offset 1 --tag angle0.005rep
+experiments/exp34b_noise_dose.py --regime base --seed 11 --angle 0.005 --hand 0.0015 --meas-offset 1 --tag angle0.005rep
+experiments/exp34b_noise_dose.py --regime base --seed 12 --angle 0.005 --hand 0.0015 --meas-offset 1 --tag angle0.005rep
+experiments/exp34b_noise_dose.py --regime base --seed 13 --angle 0.005 --hand 0.0015 --meas-offset 1 --tag angle0.005rep
+experiments/exp34b_noise_dose.py --regime base --seed 14 --angle 0.005 --hand 0.0015 --meas-offset 1 --tag angle0.005rep
+experiments/exp34b_noise_dose.py --regime base --seed 15 --angle 0.005 --hand 0.0015 --meas-offset 1 --tag angle0.005rep
+experiments/exp34b_noise_dose.py --regime highfb --seed 0 --angle 0.005 --hand 0.0015 --meas-offset 1 --tag angle0.005rep
+experiments/exp34b_noise_dose.py --regime highfb --seed 1 --angle 0.005 --hand 0.0015 --meas-offset 1 --tag angle0.005rep
+experiments/exp34b_noise_dose.py --regime highfb --seed 2 --angle 0.005 --hand 0.0015 --meas-offset 1 --tag angle0.005rep
+experiments/exp34b_noise_dose.py --regime highfb --seed 3 --angle 0.005 --hand 0.0015 --meas-offset 1 --tag angle0.005rep
+experiments/exp34b_noise_dose.py --regime highfb --seed 4 --angle 0.005 --hand 0.0015 --meas-offset 1 --tag angle0.005rep
+experiments/exp34b_noise_dose.py --regime highfb --seed 5 --angle 0.005 --hand 0.0015 --meas-offset 1 --tag angle0.005rep
+experiments/exp34b_noise_dose.py --regime highfb --seed 6 --angle 0.005 --hand 0.0015 --meas-offset 1 --tag angle0.005rep
+experiments/exp34b_noise_dose.py --regime highfb --seed 7 --angle 0.005 --hand 0.0015 --meas-offset 1 --tag angle0.005rep
+experiments/exp34b_noise_dose.py --regime highfb --seed 8 --angle 0.005 --hand 0.0015 --meas-offset 1 --tag angle0.005rep
+experiments/exp34b_noise_dose.py --regime highfb --seed 9 --angle 0.005 --hand 0.0015 --meas-offset 1 --tag angle0.005rep
+experiments/exp34b_noise_dose.py --regime highfb --seed 10 --angle 0.005 --hand 0.0015 --meas-offset 1 --tag angle0.005rep
+experiments/exp34b_noise_dose.py --regime highfb --seed 11 --angle 0.005 --hand 0.0015 --meas-offset 1 --tag angle0.005rep
+experiments/exp34b_noise_dose.py --regime highfb --seed 12 --angle 0.005 --hand 0.0015 --meas-offset 1 --tag angle0.005rep
+experiments/exp34b_noise_dose.py --regime highfb --seed 13 --angle 0.005 --hand 0.0015 --meas-offset 1 --tag angle0.005rep
+experiments/exp34b_noise_dose.py --regime highfb --seed 14 --angle 0.005 --hand 0.0015 --meas-offset 1 --tag angle0.005rep
+experiments/exp34b_noise_dose.py --regime highfb --seed 15 --angle 0.005 --hand 0.0015 --meas-offset 1 --tag angle0.005rep
+experiments/exp34b_noise_dose.py --regime base --seed 0 --emg 0.5 --tag emg0.5
+experiments/exp34b_noise_dose.py --regime base --seed 1 --emg 0.5 --tag emg0.5
+experiments/exp34b_noise_dose.py --regime base --seed 2 --emg 0.5 --tag emg0.5
+experiments/exp34b_noise_dose.py --regime base --seed 3 --emg 0.5 --tag emg0.5
+experiments/exp34b_noise_dose.py --regime base --seed 4 --emg 0.5 --tag emg0.5
+experiments/exp34b_noise_dose.py --regime base --seed 5 --emg 0.5 --tag emg0.5
+experiments/exp34b_noise_dose.py --regime base --seed 6 --emg 0.5 --tag emg0.5
+experiments/exp34b_noise_dose.py --regime base --seed 7 --emg 0.5 --tag emg0.5
+experiments/exp34b_noise_dose.py --regime base --seed 8 --emg 0.5 --tag emg0.5
+experiments/exp34b_noise_dose.py --regime base --seed 9 --emg 0.5 --tag emg0.5
+experiments/exp34b_noise_dose.py --regime base --seed 10 --emg 0.5 --tag emg0.5
+experiments/exp34b_noise_dose.py --regime base --seed 11 --emg 0.5 --tag emg0.5
+experiments/exp34b_noise_dose.py --regime base --seed 12 --emg 0.5 --tag emg0.5
+experiments/exp34b_noise_dose.py --regime base --seed 13 --emg 0.5 --tag emg0.5
+experiments/exp34b_noise_dose.py --regime base --seed 14 --emg 0.5 --tag emg0.5
+experiments/exp34b_noise_dose.py --regime base --seed 15 --emg 0.5 --tag emg0.5
+experiments/exp34b_noise_dose.py --regime highfb --seed 0 --emg 0.5 --tag emg0.5
+experiments/exp34b_noise_dose.py --regime highfb --seed 1 --emg 0.5 --tag emg0.5
+experiments/exp34b_noise_dose.py --regime highfb --seed 2 --emg 0.5 --tag emg0.5
+experiments/exp34b_noise_dose.py --regime highfb --seed 3 --emg 0.5 --tag emg0.5
+experiments/exp34b_noise_dose.py --regime highfb --seed 4 --emg 0.5 --tag emg0.5
+experiments/exp34b_noise_dose.py --regime highfb --seed 5 --emg 0.5 --tag emg0.5
+experiments/exp34b_noise_dose.py --regime highfb --seed 6 --emg 0.5 --tag emg0.5
+experiments/exp34b_noise_dose.py --regime highfb --seed 7 --emg 0.5 --tag emg0.5
+experiments/exp34b_noise_dose.py --regime highfb --seed 8 --emg 0.5 --tag emg0.5
+experiments/exp34b_noise_dose.py --regime highfb --seed 9 --emg 0.5 --tag emg0.5
+experiments/exp34b_noise_dose.py --regime highfb --seed 10 --emg 0.5 --tag emg0.5
+experiments/exp34b_noise_dose.py --regime highfb --seed 11 --emg 0.5 --tag emg0.5
+experiments/exp34b_noise_dose.py --regime highfb --seed 12 --emg 0.5 --tag emg0.5
+experiments/exp34b_noise_dose.py --regime highfb --seed 13 --emg 0.5 --tag emg0.5
+experiments/exp34b_noise_dose.py --regime highfb --seed 14 --emg 0.5 --tag emg0.5
+experiments/exp34b_noise_dose.py --regime highfb --seed 15 --emg 0.5 --tag emg0.5

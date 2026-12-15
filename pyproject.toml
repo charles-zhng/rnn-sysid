@@ -1,0 +1,19 @@
+[project]
+name = "rnn-sysid"
+version = "0.1.0"
+description = "Identifying neural motor controllers: probes, IV, and controller-body decomposition"
+requires-python = ">=3.11,<3.12"
+dependencies = []
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 110
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,4 @@
+python -m pytest tests/test_train_pg.py -q -p no:cacheprovider --tb=short
+python -m rnn_sysid.train_pg --seeds 0-1 --batch 1024 --total-steps 12e9 --lr 1e-3 --bench 2 --eval-every 10 --linear-baseline
+python -m rnn_sysid.train_pg --seeds 0-1 --batch 1024 --total-steps 12e9 --lr 1e-3 --bench 2 --eval-every 10
+python -m rnn_sysid.train_pg --seeds 0-7 --batch 1024 --total-steps 12e9 --lr 1e-3 --bench 2 --eval-every 10 --linear-baseline

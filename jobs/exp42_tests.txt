@@ -1,0 +1,2 @@
+python -m pytest tests/test_clip_series.py -q -s -x
+python -m pytest tests/test_ladder_defaults.py -q -k "ppo or a2c"

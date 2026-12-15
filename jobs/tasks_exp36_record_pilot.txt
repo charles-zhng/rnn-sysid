@@ -1,0 +1,8 @@
+python experiments/exp5_discrimination.py --stage sim --size 64 --regime base --seed 0 && python experiments/exp19_bodies.py --size 64 --regime base --seed 0 --bodies inertia0.75 inertia2
+python experiments/exp5_discrimination.py --stage sim --size 64 --regime base --seed 1 && python experiments/exp19_bodies.py --size 64 --regime base --seed 1 --bodies inertia0.75 inertia2
+python experiments/exp5_discrimination.py --stage sim --size 64 --regime base --seed 2 && python experiments/exp19_bodies.py --size 64 --regime base --seed 2 --bodies inertia0.75 inertia2
+python experiments/exp5_discrimination.py --stage sim --size 64 --regime base --seed 3 && python experiments/exp19_bodies.py --size 64 --regime base --seed 3 --bodies inertia0.75 inertia2
+python experiments/exp5_discrimination.py --stage sim --size 64 --regime varbody --seed 0 && python experiments/exp19_bodies.py --size 64 --regime varbody --seed 0 --bodies inertia0.75 inertia2
+python experiments/exp5_discrimination.py --stage sim --size 64 --regime varbody --seed 1 && python experiments/exp19_bodies.py --size 64 --regime varbody --seed 1 --bodies inertia0.75 inertia2
+python experiments/exp5_discrimination.py --stage sim --size 64 --regime varbody --seed 2 && python experiments/exp19_bodies.py --size 64 --regime varbody --seed 2 --bodies inertia0.75 inertia2
+python experiments/exp5_discrimination.py --stage sim --size 64 --regime varbody --seed 3 && python experiments/exp19_bodies.py --size 64 --regime varbody --seed 3 --bodies inertia0.75 inertia2

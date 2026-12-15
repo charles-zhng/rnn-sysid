@@ -1,0 +1,12 @@
+-m rnn_sysid.train_variants --hidden 64 --regime base --seed 12
+-m rnn_sysid.train_variants --hidden 64 --regime base --seed 13
+-m rnn_sysid.train_variants --hidden 64 --regime base --seed 14
+-m rnn_sysid.train_variants --hidden 64 --regime base --seed 15
+-m rnn_sysid.train_variants --hidden 64 --regime highfb --seed 8
+-m rnn_sysid.train_variants --hidden 64 --regime highfb --seed 9
+-m rnn_sysid.train_variants --hidden 64 --regime highfb --seed 10
+-m rnn_sysid.train_variants --hidden 64 --regime highfb --seed 11
+-m rnn_sysid.train_variants --hidden 64 --regime highfb --seed 12
+-m rnn_sysid.train_variants --hidden 64 --regime highfb --seed 13
+-m rnn_sysid.train_variants --hidden 64 --regime highfb --seed 14
+-m rnn_sysid.train_variants --hidden 64 --regime highfb --seed 15

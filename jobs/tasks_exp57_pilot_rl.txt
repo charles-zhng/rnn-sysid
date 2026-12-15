@@ -1,0 +1,4 @@
+-m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --ppo entropy_final=0.001 --codol-init project --sensory-noise 0.045 --sensory-noise-sd results/motornet/exp57/obs_sd.json --seed 0 --tag _pilot
+-m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --ppo entropy_final=0.001 --codol-init project --sensory-noise 0.045 --sensory-noise-sd results/motornet/exp57/obs_sd.json --seed 1 --tag _pilot
+-m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --ppo entropy_final=0.001 --codol-init project --sensory-noise 0.08 --sensory-noise-sd results/motornet/exp57/obs_sd.json --seed 0 --tag _pilot
+-m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --ppo entropy_final=0.001 --codol-init project --sensory-noise 0.08 --sensory-noise-sd results/motornet/exp57/obs_sd.json --seed 1 --tag _pilot

@@ -1,0 +1,3 @@
+-m rnn_sysid.train_supervised --task codol --regime base --seeds 0-15 --updates 15000 --eval-every 100 --ckpt-every 1000 --batch 256 --lr 1e-3 --trial-clip 10 --codol-init project --sensory-noise 0.05 --sensory-noise-sd results/motornet/exp57/obs_sd.json
+-m rnn_sysid.train_supervised --task codol --regime base --seeds 0-15 --updates 15000 --eval-every 100 --ckpt-every 1000 --batch 256 --lr 1e-3 --trial-clip 10 --codol-init project --sensory-noise 0.07 --sensory-noise-sd results/motornet/exp57/obs_sd.json
+-m rnn_sysid.train_supervised --task codol --regime base --seeds 0-15 --updates 15000 --eval-every 100 --ckpt-every 1000 --batch 256 --lr 1e-3 --trial-clip 10 --codol-init project --sensory-noise 0.09 --sensory-noise-sd results/motornet/exp57/obs_sd.json

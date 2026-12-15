@@ -1,0 +1,1 @@
+python scripts/exp52_reg_values.py --cells codol,codol-sl,codol-sus0.001,codol-sus0.001-sl --seeds 0-3 --cells2 codol-sus0.003,codol-sus0.01,codol-sus0.03,codol-sus0.1,codol-sus0.3,codol-sus0.003-sl,codol-sus0.01-sl,codol-sus0.03-sl,codol-sus0.1-sl,codol-sus0.3-sl,codol-sus1-sl --seeds2 0-1

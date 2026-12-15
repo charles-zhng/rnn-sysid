@@ -1,0 +1,2 @@
+-m rnn_sysid.train_pg --seeds 0-1 --fixed-std 0.2 --batch 1024 --total-steps 48e9 --lr 1e-3 --linear-baseline --tag _pilot48_b1024_lr1e-3
+-m rnn_sysid.train_pg --seeds 0-1 --fixed-std 0.2 --batch 2048 --total-steps 48e9 --lr 1e-3 --linear-baseline --tag _pilot48_b2048_lr1e-3

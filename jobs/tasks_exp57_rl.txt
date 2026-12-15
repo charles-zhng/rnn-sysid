@@ -1,0 +1,6 @@
+--seeds 0-7 --total-steps 6000000000 --entropy-final 0 --ppo entropy_final=0.001 --codol-init project --sensory-noise 0.05 --sensory-noise-sd results/motornet/exp57/obs_sd.json
+--seeds 8-15 --total-steps 6000000000 --entropy-final 0 --ppo entropy_final=0.001 --codol-init project --sensory-noise 0.05 --sensory-noise-sd results/motornet/exp57/obs_sd.json
+--seeds 0-7 --total-steps 6000000000 --entropy-final 0 --ppo entropy_final=0.001 --codol-init project --sensory-noise 0.07 --sensory-noise-sd results/motornet/exp57/obs_sd.json
+--seeds 8-15 --total-steps 6000000000 --entropy-final 0 --ppo entropy_final=0.001 --codol-init project --sensory-noise 0.07 --sensory-noise-sd results/motornet/exp57/obs_sd.json
+--seeds 0-7 --total-steps 6000000000 --entropy-final 0 --ppo entropy_final=0.001 --codol-init project --sensory-noise 0.09 --sensory-noise-sd results/motornet/exp57/obs_sd.json
+--seeds 8-15 --total-steps 6000000000 --entropy-final 0 --ppo entropy_final=0.001 --codol-init project --sensory-noise 0.09 --sensory-noise-sd results/motornet/exp57/obs_sd.json

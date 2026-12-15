@@ -1,0 +1,6 @@
+experiments/exp8_outputnull.py --stage sim --size 64 --seed 0
+experiments/exp8_outputnull.py --stage sim --size 64 --seed 1
+experiments/exp8_outputnull.py --stage sim --size 64 --seed 2
+experiments/exp8_outputnull.py --stage sim --size 256 --seed 20
+experiments/exp8_outputnull.py --stage sim --size 256 --seed 21
+experiments/exp8_outputnull.py --stage sim --size 256 --seed 22

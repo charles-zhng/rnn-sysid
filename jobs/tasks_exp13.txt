@@ -1,0 +1,8 @@
+experiments/exp5_discrimination.py --stage sim --size 64 --regime base-fixed --seed 0
+experiments/exp11_objective.py --stage gain --regime base-fixed --seed 0
+experiments/exp5_discrimination.py --stage sim --size 64 --regime base-fixed --seed 1
+experiments/exp11_objective.py --stage gain --regime base-fixed --seed 1
+experiments/exp5_discrimination.py --stage sim --size 64 --regime base-fixed --seed 2
+experiments/exp11_objective.py --stage gain --regime base-fixed --seed 2
+experiments/exp5_discrimination.py --stage sim --size 64 --regime base-fixed --seed 3
+experiments/exp11_objective.py --stage gain --regime base-fixed --seed 3

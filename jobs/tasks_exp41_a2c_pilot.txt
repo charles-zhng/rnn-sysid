@@ -1,0 +1,6 @@
+-m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --codol-init project --fixed-std 0.2 --a2c --ppo entropy_final=0.001 learning_rate=3e-4 --seed 0 --tag _pilot_lr3e-4
+-m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --codol-init project --fixed-std 0.2 --a2c --ppo entropy_final=0.001 learning_rate=3e-4 --seed 1 --tag _pilot_lr3e-4
+-m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --codol-init project --fixed-std 0.2 --a2c --ppo entropy_final=0.001 learning_rate=1e-3 --seed 0 --tag _pilot_lr1e-3
+-m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --codol-init project --fixed-std 0.2 --a2c --ppo entropy_final=0.001 learning_rate=1e-3 --seed 1 --tag _pilot_lr1e-3
+-m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --codol-init project --fixed-std 0.2 --a2c --ppo entropy_final=0.001 learning_rate=3e-3 --seed 0 --tag _pilot_lr3e-3
+-m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --codol-init project --fixed-std 0.2 --a2c --ppo entropy_final=0.001 learning_rate=3e-3 --seed 1 --tag _pilot_lr3e-3

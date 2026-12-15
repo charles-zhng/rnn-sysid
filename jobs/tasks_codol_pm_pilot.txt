@@ -1,0 +1,6 @@
+-m rnn_sysid.train_supervised --task codol_pm --regime base --seeds 0-3 --updates 15000 --eval-every 100 --ckpt-every 1000 --batch 256 --lr 1e-3 --trial-clip 10 --tag _pilot
+-m rnn_sysid.train_supervised --task codol_pm --regime base --seeds 0-3 --updates 15000 --eval-every 100 --ckpt-every 1000 --batch 256 --lr 1e-3 --trial-clip 10 --tag _pilot --command-noise 0.4
+-m rnn_sysid.train_variants --task codol_pm --regime base --total-steps 6000000000 --entropy-final 0 --ppo entropy_final=0.001 --tag _pilot --seed 0
+-m rnn_sysid.train_variants --task codol_pm --regime base --total-steps 6000000000 --entropy-final 0 --ppo entropy_final=0.001 --tag _pilot --seed 1
+-m rnn_sysid.train_variants --task codol_pm --regime base --total-steps 6000000000 --entropy-final 0 --ppo entropy_final=0.001 --tag _pilot --seed 2
+-m rnn_sysid.train_variants --task codol_pm --regime base --total-steps 6000000000 --entropy-final 0 --ppo entropy_final=0.001 --tag _pilot --seed 3

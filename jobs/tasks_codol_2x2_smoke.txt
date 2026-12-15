@@ -1,0 +1,1 @@
+-m rnn_sysid.train_variants --task codol --regime base --total-steps 100000000 --entropy-final 0 --ppo entropy_final=0.001 --codol-init project --seed 0 --fixed-std 0.1 --tag _smoke

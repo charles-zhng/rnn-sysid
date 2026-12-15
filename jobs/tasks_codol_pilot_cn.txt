@@ -1,0 +1,6 @@
+-m rnn_sysid.train_supervised --task codol --regime base --seeds 0-3 --updates 15000 --eval-every 100 --ckpt-every 1000 --batch 256 --lr 1e-3 --trial-clip 10 --tag _pilot --command-noise 0.2 --codol-init project
+-m rnn_sysid.train_supervised --task codol --regime base --seeds 0-3 --updates 15000 --eval-every 100 --ckpt-every 1000 --batch 256 --lr 1e-3 --trial-clip 10 --tag _pilot --command-noise 0.4 --codol-init project
+-m rnn_sysid.train_supervised --task codol --regime base --seeds 0-3 --updates 15000 --eval-every 100 --ckpt-every 1000 --batch 256 --lr 1e-3 --trial-clip 10 --tag _pilot --command-noise 0.7 --codol-init project
+-m rnn_sysid.train_supervised --task codol --regime base --seeds 0-3 --updates 15000 --eval-every 100 --ckpt-every 1000 --batch 256 --lr 1e-3 --trial-clip 10 --tag _pilot --command-noise 0.2 --codol-init paper
+-m rnn_sysid.train_supervised --task codol --regime base --seeds 0-3 --updates 15000 --eval-every 100 --ckpt-every 1000 --batch 256 --lr 1e-3 --trial-clip 10 --tag _pilot --command-noise 0.4 --codol-init paper
+-m rnn_sysid.train_supervised --task codol --regime base --seeds 0-3 --updates 15000 --eval-every 100 --ckpt-every 1000 --batch 256 --lr 1e-3 --trial-clip 10 --tag _pilot --command-noise 0.7 --codol-init paper

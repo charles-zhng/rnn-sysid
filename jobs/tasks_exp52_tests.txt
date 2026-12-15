@@ -1,0 +1,2 @@
+python -m pytest -q -p no:cacheprovider --basetemp=$TMPDIR/exp52_tests2 -s tests/test_exp52_sussillo.py
+PYTHONPATH=${SCRATCH_DIR:-$PWD/scratch}/tmp/sussillo/origpkg python -c "import rnn_sysid.train_supervised as t; print('module', t.__file__)" && PYTHONPATH=${SCRATCH_DIR:-$PWD/scratch}/tmp/sussillo/origpkg python -m pytest -q -p no:cacheprovider --basetemp=$TMPDIR/exp52_tests3 tests/test_train_supervised.py -k vmapped; python -m pytest -q -p no:cacheprovider --basetemp=$TMPDIR/exp52_tests4 tests/test_train_supervised.py -k vmapped

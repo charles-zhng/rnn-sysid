@@ -1,0 +1,16 @@
+-m rnn_sysid.train_variants --task codol_pm --regime base --total-steps 12000000000 --entropy-final 0 --ppo entropy_final=0.001 --seed 0
+-m rnn_sysid.train_variants --task codol_pm --regime base --total-steps 12000000000 --entropy-final 0 --ppo entropy_final=0.001 --seed 1
+-m rnn_sysid.train_variants --task codol_pm --regime base --total-steps 12000000000 --entropy-final 0 --ppo entropy_final=0.001 --seed 2
+-m rnn_sysid.train_variants --task codol_pm --regime base --total-steps 12000000000 --entropy-final 0 --ppo entropy_final=0.001 --seed 3
+-m rnn_sysid.train_variants --task codol_pm --regime base --total-steps 12000000000 --entropy-final 0 --ppo entropy_final=0.001 --seed 4
+-m rnn_sysid.train_variants --task codol_pm --regime base --total-steps 12000000000 --entropy-final 0 --ppo entropy_final=0.001 --seed 5
+-m rnn_sysid.train_variants --task codol_pm --regime base --total-steps 12000000000 --entropy-final 0 --ppo entropy_final=0.001 --seed 6
+-m rnn_sysid.train_variants --task codol_pm --regime base --total-steps 12000000000 --entropy-final 0 --ppo entropy_final=0.001 --seed 7
+-m rnn_sysid.train_variants --task codol_pm --regime base --total-steps 12000000000 --entropy-final 0 --ppo entropy_final=0.001 --seed 8
+-m rnn_sysid.train_variants --task codol_pm --regime base --total-steps 12000000000 --entropy-final 0 --ppo entropy_final=0.001 --seed 9
+-m rnn_sysid.train_variants --task codol_pm --regime base --total-steps 12000000000 --entropy-final 0 --ppo entropy_final=0.001 --seed 10
+-m rnn_sysid.train_variants --task codol_pm --regime base --total-steps 12000000000 --entropy-final 0 --ppo entropy_final=0.001 --seed 11
+-m rnn_sysid.train_variants --task codol_pm --regime base --total-steps 12000000000 --entropy-final 0 --ppo entropy_final=0.001 --seed 12
+-m rnn_sysid.train_variants --task codol_pm --regime base --total-steps 12000000000 --entropy-final 0 --ppo entropy_final=0.001 --seed 13
+-m rnn_sysid.train_variants --task codol_pm --regime base --total-steps 12000000000 --entropy-final 0 --ppo entropy_final=0.001 --seed 14
+-m rnn_sysid.train_variants --task codol_pm --regime base --total-steps 12000000000 --entropy-final 0 --ppo entropy_final=0.001 --seed 15

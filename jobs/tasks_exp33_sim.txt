@@ -1,0 +1,28 @@
+experiments/exp5_discrimination.py --stage sim --size 64 --regime base --seed 12
+experiments/exp5_discrimination.py --stage sim --size 64 --regime base --seed 13
+experiments/exp5_discrimination.py --stage sim --size 64 --regime base --seed 14
+experiments/exp5_discrimination.py --stage sim --size 64 --regime base --seed 15
+experiments/exp5_discrimination.py --stage sim --size 64 --regime highfb --seed 8
+experiments/exp5_discrimination.py --stage sim --size 64 --regime highfb --seed 9
+experiments/exp5_discrimination.py --stage sim --size 64 --regime highfb --seed 10
+experiments/exp5_discrimination.py --stage sim --size 64 --regime highfb --seed 11
+experiments/exp5_discrimination.py --stage sim --size 64 --regime highfb --seed 12
+experiments/exp5_discrimination.py --stage sim --size 64 --regime highfb --seed 13
+experiments/exp5_discrimination.py --stage sim --size 64 --regime highfb --seed 14
+experiments/exp5_discrimination.py --stage sim --size 64 --regime highfb --seed 15
+experiments/exp19_bodies.py --regime base --seed 8
+experiments/exp19_bodies.py --regime highfb --seed 8
+experiments/exp19_bodies.py --regime base --seed 9
+experiments/exp19_bodies.py --regime highfb --seed 9
+experiments/exp19_bodies.py --regime base --seed 10
+experiments/exp19_bodies.py --regime highfb --seed 10
+experiments/exp19_bodies.py --regime base --seed 11
+experiments/exp19_bodies.py --regime highfb --seed 11
+experiments/exp19_bodies.py --regime base --seed 12
+experiments/exp19_bodies.py --regime highfb --seed 12
+experiments/exp19_bodies.py --regime base --seed 13
+experiments/exp19_bodies.py --regime highfb --seed 13
+experiments/exp19_bodies.py --regime base --seed 14
+experiments/exp19_bodies.py --regime highfb --seed 14
+experiments/exp19_bodies.py --regime base --seed 15
+experiments/exp19_bodies.py --regime highfb --seed 15
