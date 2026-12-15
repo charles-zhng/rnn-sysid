@@ -1,1 +1,0 @@
--m rnn_sysid.train_supervised --task codol --regime base --seeds 0-1 --updates 200 --eval-every 100 --ckpt-every 100 --batch 64 --lr 1e-3 --trial-clip 10 --codol-init project --noise-schedule results/motornet/codol_rlnoise/rl_noise_schedule.json --tag _smoke

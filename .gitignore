@@ -4,12 +4,12 @@
 !/scripts/
 !/report/
 !/experiments/
-!/jobs/
 !/tests/
 !/configs/
 !/pyproject.toml
 !/requirements-lock.txt
 !/README.md
+!/paper_commands.txt
 !/.gitignore
 /report/*
 !/report/*.py
@@ -31,3 +31,4 @@ __pycache__/
 *.err
 *.md
 !/README.md
+!/paper_commands.txt

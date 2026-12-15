@@ -1,6 +1,0 @@
--m rnn_sysid.train_pg --seeds 0-1 --fixed-std 0.2 --batch 1024 --total-steps 12e9 --lr 3e-4 --tag _pilot_b1024_lr3e-4
--m rnn_sysid.train_pg --seeds 0-1 --fixed-std 0.2 --batch 1024 --total-steps 12e9 --lr 1e-3 --tag _pilot_b1024_lr1e-3
--m rnn_sysid.train_pg --seeds 0-1 --fixed-std 0.2 --batch 1024 --total-steps 12e9 --lr 3e-3 --tag _pilot_b1024_lr3e-3
--m rnn_sysid.train_pg --seeds 0-1 --fixed-std 0.2 --batch 4096 --total-steps 12e9 --lr 3e-4 --tag _pilot_b4096_lr3e-4
--m rnn_sysid.train_pg --seeds 0-1 --fixed-std 0.2 --batch 4096 --total-steps 12e9 --lr 1e-3 --tag _pilot_b4096_lr1e-3
--m rnn_sysid.train_pg --seeds 0-1 --fixed-std 0.2 --batch 4096 --total-steps 12e9 --lr 3e-3 --tag _pilot_b4096_lr3e-3

@@ -1,2 +1,0 @@
--m rnn_sysid.train_variants --task codol --regime base --entropy-final 0 --codol-init project --fixed-std 0.2 --total-steps 12000000000 --regime-suffix=-clip0.1-12e9 --ppo entropy_final=0.001 clip_eps=0.1 --seed 0 --log-policy-change
--m rnn_sysid.train_variants --task codol --regime base --entropy-final 0 --codol-init project --fixed-std 0.2 --total-steps 12000000000 --regime-suffix=-clip0.1-12e9 --ppo entropy_final=0.001 clip_eps=0.1 --seed 1 --log-policy-change

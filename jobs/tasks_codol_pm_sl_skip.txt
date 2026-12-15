@@ -1,1 +1,0 @@
--m rnn_sysid.train_supervised --task codol_pm --regime base --seeds 0-15 --updates 30000 --eval-every 100 --ckpt-every 1000 --batch 256 --lr 1e-3 --trial-clip 10 --skip-above 10 --tag _skip10

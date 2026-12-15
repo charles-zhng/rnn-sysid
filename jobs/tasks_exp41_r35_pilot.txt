@@ -1,4 +1,0 @@
--m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --codol-init project --fixed-std 0.2 --regime-suffix=-noclip --ppo entropy_final=0.001 clip_eps=1e9 --seed 0 --tag _pilot
--m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --codol-init project --fixed-std 0.2 --regime-suffix=-e1noclip --ppo entropy_final=0.001 update_epochs=1 clip_eps=1e9 --seed 0 --tag _pilot
--m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --codol-init project --fixed-std 0.2 --regime-suffix=-noclip --ppo entropy_final=0.001 clip_eps=1e9 --seed 1 --tag _pilot
--m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --codol-init project --fixed-std 0.2 --regime-suffix=-e1noclip --ppo entropy_final=0.001 update_epochs=1 clip_eps=1e9 --seed 1 --tag _pilot

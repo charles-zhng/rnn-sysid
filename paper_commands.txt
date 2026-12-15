@@ -1,0 +1,154 @@
+# Commands to reproduce the paper's experiments. Run from the repo root on a GPU machine, with the venv active.
+# Lines starting with "#" are notes. "{seed}" means: run the line once per seed in the range given above it.
+# Networks are written to checkpoints/motornet/2link_muscle_mn/<task>/2link_muscle_mn__gru64__<group>__s<seed>/.
+#
+# ---------------------------------------------------------------- 0. prerequisite
+# Per-channel spread of the clean observations, used to scale sensory noise (needs the codol and codol-sl networks):
+#   python scripts/exp57_sensory_noise.py obs_sd
+#
+# ---------------------------------------------------------------- 1. training
+# Exact commands, read from the saved config of every network used in the paper.
+# Fig 1: reference sets (arm)
+# codol: seeds 0-15
+python -m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --ppo entropy_final=0.001 --codol-init project --seed '{seed}'
+# codol-sl: seeds 0-15 (one run trains all listed seeds)
+python -m rnn_sysid.train_supervised --task codol --regime base --seeds 0-15 --updates 15000 --eval-every 100 --ckpt-every 1000 --batch 256 --lr 1e-3 --trial-clip 10 --codol-init project
+
+# Fig 1D: point mass
+# codolpm: seeds 0-15
+python -m rnn_sysid.train_variants --task codol_pm --regime base --total-steps 12000000000 --entropy-final 0 --ppo entropy_final=0.001 --seed '{seed}'
+# codolpm-sl: seeds 0-15 (one run trains all listed seeds)
+python -m rnn_sysid.train_supervised --task codol_pm --regime base --seeds 0-15 --updates 30000 --eval-every 100 --ckpt-every 1000 --batch 256 --lr 1e-3 --trial-clip 10
+
+# Fig 2: heavier arms
+# codol-m1.5: seeds 100-107
+python -m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --ppo entropy_final=0.001 --codol-init project --arm-scale 1.5 --seed '{seed}'
+# codol-m1.5-sl: seeds 100-107 (one run trains all listed seeds)
+python -m rnn_sysid.train_supervised --task codol --regime base --seeds 100-107 --updates 15000 --eval-every 100 --ckpt-every 1000 --batch 256 --lr 1e-3 --trial-clip 10 --codol-init project --arm-scale 1.5
+# codol-m2: seeds 100-107
+python -m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --ppo entropy_final=0.001 --codol-init project --arm-scale 2 --seed '{seed}'
+# codol-m2-sl: seeds 100-107 (one run trains all listed seeds)
+python -m rnn_sysid.train_supervised --task codol --regime base --seeds 100-107 --updates 15000 --eval-every 100 --ckpt-every 1000 --batch 256 --lr 1e-3 --trial-clip 10 --codol-init project --arm-scale 2
+
+# Fig 3: sensory delay (10 ms = delay 1, 30 ms = delay 3) and the co-contraction-matched no-delay sets
+# codol-ent4x: seeds 100-107
+python -m rnn_sysid.train_variants --task codol --regime base --entropy-final 0 --codol-init project --total-steps 6000000000 --seed '{seed}' --regime-suffix=-ent4x --ppo ent_coef=0.02 entropy_final=0.004
+# codol-u60k-sl: seeds 100-107 (one run trains all listed seeds)
+python -m rnn_sysid.train_supervised --task codol --regime base --seeds 100-107 --eval-every 100 --ckpt-every 1000 --batch 256 --lr 1e-3 --trial-clip 10 --codol-init project --updates 60000 --delay 0 --regime-suffix=-u60k
+# codol-d1-ent4x: seeds 100-107
+python -m rnn_sysid.train_variants --task codol --regime base --entropy-final 0 --codol-init project --total-steps 6000000000 --delay 1 --seed '{seed}' --regime-suffix=-ent4x --ppo ent_coef=0.02 entropy_final=0.004
+# codol-d1-u60k-sl: seeds 100-107 (one run trains all listed seeds)
+python -m rnn_sysid.train_supervised --task codol --regime base --seeds 100-107 --eval-every 100 --ckpt-every 1000 --batch 256 --lr 1e-3 --trial-clip 10 --codol-init project --updates 60000 --delay 1 --regime-suffix=-u60k
+# codol-d3-ent4x: seeds 100-107
+python -m rnn_sysid.train_variants --task codol --regime base --entropy-final 0 --codol-init project --total-steps 6000000000 --delay 3 --seed '{seed}' --regime-suffix=-ent4x --ppo ent_coef=0.02 entropy_final=0.004
+# codol-d3-sl: seeds 100-107 (one run trains all listed seeds)
+python -m rnn_sysid.train_supervised --task codol --regime base --seeds 100-107 --updates 15000 --eval-every 100 --ckpt-every 1000 --batch 256 --lr 1e-3 --trial-clip 10 --codol-init project --delay 3
+
+# Fig 4: motor (action) noise; RL with fixed action noise 0.2
+# codol-cn0.2-sl: seeds 0-15 (one run trains all listed seeds)
+python -m rnn_sysid.train_supervised --task codol --regime base --seeds 0-15 --updates 15000 --eval-every 100 --ckpt-every 1000 --batch 256 --lr 1e-3 --trial-clip 10 --command-noise 0.2 --codol-init project
+# codol-cn0.4-sl: seeds 0-15 (one run trains all listed seeds)
+python -m rnn_sysid.train_supervised --task codol --regime base --seeds 0-15 --updates 15000 --eval-every 100 --ckpt-every 1000 --batch 256 --lr 1e-3 --trial-clip 10 --command-noise 0.4 --codol-init project
+# codol-cn0.7-sl: seeds 0-15 (one run trains all listed seeds)
+python -m rnn_sysid.train_supervised --task codol --regime base --seeds 0-15 --updates 15000 --eval-every 100 --ckpt-every 1000 --batch 256 --lr 1e-3 --trial-clip 10 --command-noise 0.7 --codol-init project
+# codol-fs0.2: seeds 0-15
+python -m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --ppo entropy_final=0.001 --codol-init project --seed '{seed}' --fixed-std 0.2
+
+# Fig 5: baseline PPO ladder (other rows: codol-sl, codol-cn0.2-sl, codol-fs0.2 above)
+# codol-cn0.2-disc-sl: seeds 0-15 (one run trains all listed seeds)
+python -m rnn_sysid.train_supervised --task codol --regime base --seeds 0-15 --updates 15000 --eval-every 100 --ckpt-every 1000 --batch 256 --lr 1e-3 --trial-clip 10 --command-noise 0.2 --codol-init project --discount 0.99
+# codol-fs0.2-pglin: seeds 0-7 (one run trains all listed seeds)
+python -m rnn_sysid.train_pg --seeds 0-7 --fixed-std 0.2 --batch 1024 --total-steps 48e9 --lr 1e-3 --linear-baseline
+# codol-fs0.2-pglin: seeds 8-15 (one run trains all listed seeds)
+python -m rnn_sysid.train_pg --seeds 8-15 --fixed-std 0.2 --batch 1024 --total-steps 48e9 --lr 1e-3 --linear-baseline
+# codol-fs0.2-a2c: seeds 0-15
+python -m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --codol-init project --fixed-std 0.2 --a2c --ppo entropy_final=0.001 learning_rate=3e-3 --seed '{seed}'
+# codol-fs0.2-noclip: seeds 0-15
+python -m rnn_sysid.train_variants --task codol --regime base --total-steps 6000000000 --entropy-final 0 --codol-init project --fixed-std 0.2 --regime-suffix=-noclip --ppo entropy_final=0.001 clip_eps=1e9 --seed '{seed}'
+
+# Section 4.4: sensory noise
+# codol-sn0.05-sl: seeds 0-15 (one run trains all listed seeds)
+python -m rnn_sysid.train_supervised --task codol --regime base --seeds 0-15 --updates 15000 --eval-every 100 --ckpt-every 1000 --batch 256 --lr 1e-3 --trial-clip 10 --codol-init project --sensory-noise 0.05 --sensory-noise-sd results/motornet/exp57/obs_sd.json
+# codol-sn0.05: seeds 0-7 (one run trains all listed seeds)
+python -m rnn_sysid.ppo_vmap --seeds 0-7 --total-steps 6000000000 --entropy-final 0 --ppo entropy_final=0.001 --codol-init project --sensory-noise 0.05 --sensory-noise-sd results/motornet/exp57/obs_sd.json
+# codol-sn0.05: seeds 8-15 (one run trains all listed seeds)
+python -m rnn_sysid.ppo_vmap --seeds 8-15 --total-steps 6000000000 --entropy-final 0 --ppo entropy_final=0.001 --codol-init project --sensory-noise 0.05 --sensory-noise-sd results/motornet/exp57/obs_sd.json
+# codol-sn0.07-sl: seeds 0-15 (one run trains all listed seeds)
+python -m rnn_sysid.train_supervised --task codol --regime base --seeds 0-15 --updates 15000 --eval-every 100 --ckpt-every 1000 --batch 256 --lr 1e-3 --trial-clip 10 --codol-init project --sensory-noise 0.07 --sensory-noise-sd results/motornet/exp57/obs_sd.json
+# codol-sn0.07: seeds 0-7 (one run trains all listed seeds)
+python -m rnn_sysid.ppo_vmap --seeds 0-7 --total-steps 6000000000 --entropy-final 0 --ppo entropy_final=0.001 --codol-init project --sensory-noise 0.07 --sensory-noise-sd results/motornet/exp57/obs_sd.json
+# codol-sn0.07: seeds 8-15 (one run trains all listed seeds)
+python -m rnn_sysid.ppo_vmap --seeds 8-15 --total-steps 6000000000 --entropy-final 0 --ppo entropy_final=0.001 --codol-init project --sensory-noise 0.07 --sensory-noise-sd results/motornet/exp57/obs_sd.json
+# codol-sn0.09-sl: seeds 0-15 (one run trains all listed seeds)
+python -m rnn_sysid.train_supervised --task codol --regime base --seeds 0-15 --updates 15000 --eval-every 100 --ckpt-every 1000 --batch 256 --lr 1e-3 --trial-clip 10 --codol-init project --sensory-noise 0.09 --sensory-noise-sd results/motornet/exp57/obs_sd.json
+# codol-sn0.09: seeds 0-7 (one run trains all listed seeds)
+python -m rnn_sysid.ppo_vmap --seeds 0-7 --total-steps 6000000000 --entropy-final 0 --ppo entropy_final=0.001 --codol-init project --sensory-noise 0.09 --sensory-noise-sd results/motornet/exp57/obs_sd.json
+# codol-sn0.09: seeds 8-15 (one run trains all listed seeds)
+python -m rnn_sysid.ppo_vmap --seeds 8-15 --total-steps 6000000000 --entropy-final 0 --ppo entropy_final=0.001 --codol-init project --sensory-noise 0.09 --sensory-noise-sd results/motornet/exp57/obs_sd.json
+
+# Fig 6: equal-settings pilot
+# codol-fs0.2-pglin-eq48e9: seeds 0-1 (one run trains all listed seeds)
+python -m rnn_sysid.train_pg --seeds 0-1 --fixed-std 0.2 --batch 1048 --total-steps 48066723840 --lr 3e-4 --lr-final 1e-5 --eval-every 96 --ckpt-every 960 --matmul-precision unset --regime-suffix=-eq48e9 --linear-baseline
+# codol-fs0.2-pgcritic-eq48e9: seeds 0-1 (one run trains all listed seeds)
+python -m rnn_sysid.train_pg --seeds 0-1 --fixed-std 0.2 --batch 1048 --total-steps 48066723840 --lr 3e-4 --lr-final 1e-5 --eval-every 96 --ckpt-every 960 --matmul-precision unset --regime-suffix=-eq48e9 --critic-baseline
+# codol-fs0.2-a2c-eq48e9: seeds 0-1
+python -m rnn_sysid.train_variants --task codol --regime base --total-steps 48000000000 --entropy-final 0 --codol-init project --fixed-std 0.2 --a2c --regime-suffix=-eq48e9 --ppo entropy_final=0.001 num_evals=241 --seed '{seed}'
+# codol-fs0.2-noclip-eq48e9: seeds 0-1
+python -m rnn_sysid.train_variants --task codol --regime base --total-steps 48000000000 --entropy-final 0 --codol-init project --fixed-std 0.2 --regime-suffix=-noclip-eq48e9 --ppo entropy_final=0.001 clip_eps=1e9 num_evals=241 --seed '{seed}'
+# codol-fs0.2-eq48e9: seeds 0-1
+python -m rnn_sysid.train_variants --task codol --regime base --total-steps 48000000000 --entropy-final 0 --codol-init project --fixed-std 0.2 --regime-suffix=-eq48e9 --ppo entropy_final=0.001 num_evals=241 --seed '{seed}'
+
+
+# ---------------------------------------------------------------- 2. evaluation, recordings and measurements
+# Each network: test reward and the checkpoint where it plateaued (the training check reported in the paper).
+#   python scripts/codol_pilot_eval.py RUN_DIR [RUN_DIR ...]
+#   python scripts/codol_plateau_ckpt.py RUN_DIR [RUN_DIR ...]
+#
+# Fig 1: recordings and measurements of the reference sets, stability, point mass, example reach
+python scripts/codol_measure.py --cells codol-sl,codol --seeds 0-15
+python report/codol_compare.py
+python report/codol_percent.py
+python scripts/exp36_spectra.py run --task codol --cells codol,codol-sl --seeds 0-15 --x64
+python scripts/exp36_spectra.py collect --suffix __f64
+python scripts/codol_pm_measure.py --cells codolpm-sl,codolpm --seeds 0-15
+python report/codol_pm_compare.py
+python scripts/fig1_example_reach.py
+#
+# Fig 2: heavier arms
+python scripts/exp53_heavier_arm.py measure --scale 1.5
+python scripts/exp53_heavier_arm.py measure --scale 2
+python scripts/exp53_heavier_arm.py analyze
+python scripts/exp53_body_vs_learner.py
+#
+# Fig 3: sensory delay (round r5_newnd = the co-contraction-matched no-delay sets) and the stability follow-up
+python scripts/exp55_delay.py measure --round r5_newnd --delay 0
+python scripts/exp55_delay.py measure --round r5_newnd --delay 1
+python scripts/exp55_delay.py measure --round r5_newnd --delay 3
+python scripts/exp55_delay.py analyze --round r5_newnd
+python scripts/exp55_dynamics.py run --groups sl0,sl10,sl30,rl0,rl10,rl30 --seeds 100-107
+python scripts/exp55_dynamics.py analyze
+#
+# Figs 4-5: motor noise and the baseline ladder (positions between the two reference sets)
+python scripts/codol_measure.py --cells codol-cn0.2-sl,codol-cn0.4-sl,codol-cn0.7-sl,codol-cn0.2-disc-sl,codol-fs0.2,codol-fs0.2-pglin,codol-fs0.2-a2c,codol-fs0.2-noclip --seeds 0-15
+python report/codol_ladder.py
+python report/codol_ladder_nocritic.py
+python report/codol_small_step.py
+# report/paper_figs/fig3.py also draws a training-length panel that the paper does not use; it reads
+# results/motornet/exp50/positions_along_training.json (report/codol_ladder_checkpoints.py --stage gpu, then --stage cpu).
+#
+# Section 4.4: sensory noise
+python scripts/exp57_sensory_noise.py eval_noisy checkpoints/motornet/2link_muscle_mn/codol_reach/2link_muscle_mn__gru64__codol-cn0.[247]-sl__s*
+python scripts/codol_measure.py --cells codol-sn0.05-sl,codol-sn0.07-sl,codol-sn0.09-sl,codol-sn0.05,codol-sn0.07,codol-sn0.09 --seeds 0-15 --out results/motornet/exp57/rec
+python scripts/exp57_sensory_noise.py analyze --levels 0.05,0.07,0.09
+#
+# Fig 6: equal-settings pilot (positions at checkpoints along training)
+python report/exp54_ckpt.py --stage gpu --cells codol-fs0.2-pglin-eq48e9,codol-fs0.2-pgcritic-eq48e9,codol-fs0.2-a2c-eq48e9,codol-fs0.2-noclip-eq48e9,codol-fs0.2-eq48e9
+python report/exp54_ckpt.py --stage cpu
+
+# ---------------------------------------------------------------- 3. figures
+python report/paper_figs/fig1.py
+python report/paper_figs/fig2.py
+python report/paper_figs/fig2_delay.py --summary results/motornet/exp55/r2/summary_r5_d10u60k_30_vs_new_nodelay.json --name fig2_delay_10u60k_30_newnd --delays 10,30
+python report/paper_figs/fig3.py
+python report/paper_figs/fig3_sensory_noise.py
+python report/paper_figs/fig6_equal_settings.py

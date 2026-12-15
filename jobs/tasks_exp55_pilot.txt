@@ -1,4 +1,0 @@
--m rnn_sysid.train_variants --task codol --regime base --total-steps 300000000 --entropy-final 0 --ppo entropy_final=0.001 --codol-init project --delay 3 --seed 100 --tag _pilot
--m rnn_sysid.train_variants --task codol --regime base --total-steps 300000000 --entropy-final 0 --ppo entropy_final=0.001 --codol-init project --delay 6 --seed 100 --tag _pilot
--m rnn_sysid.train_supervised --task codol --regime base --seeds 100-107 --updates 15000 --eval-every 100 --ckpt-every 1000 --batch 256 --lr 1e-3 --trial-clip 10 --codol-init project --delay 3 --bench 3
--m rnn_sysid.train_supervised --task codol --regime base --seeds 100-107 --updates 15000 --eval-every 100 --ckpt-every 1000 --batch 256 --lr 1e-3 --trial-clip 10 --codol-init project --delay 6 --bench 3

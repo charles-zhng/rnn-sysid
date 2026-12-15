@@ -1,4 +1,0 @@
--m rnn_sysid.train_supervised --task codol --regime base --seeds 100,104,105 --eval-every 100 --ckpt-every 1000 --batch 256 --codol-init project --delay 6 --tag _pilot --lr 1e-3 --updates 60000 --trial-clip 0.3 --regime-suffix=-tc0.3-u60k
--m rnn_sysid.train_supervised --task codol --regime base --seeds 100,104,105 --eval-every 100 --ckpt-every 1000 --batch 256 --codol-init project --delay 6 --tag _pilot --lr 3e-4 --updates 120000 --trial-clip 0.3 --regime-suffix=-lr3e-4-tc0.3-u120k
--m rnn_sysid.train_supervised --task codol --regime base --seeds 100,104,105 --eval-every 100 --ckpt-every 1000 --batch 256 --codol-init project --delay 6 --tag _pilot --lr 3e-4 --updates 120000 --trial-clip 0.1 --regime-suffix=-lr3e-4-tc0.1-u120k
--m rnn_sysid.train_supervised --task codol --regime base --seeds 100,104,105 --eval-every 100 --ckpt-every 1000 --batch 256 --codol-init project --delay 6 --tag _pilot --lr 1e-3 --updates 120000 --trial-clip 1 --regime-suffix=-tc1-u120k

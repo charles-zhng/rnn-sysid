@@ -1,6 +1,0 @@
-python -m pytest tests/test_train_pg.py -q -p no:cacheprovider --tb=short
-python -m pytest tests/test_ladder_defaults.py -q -p no:cacheprovider --tb=short
-python -m pytest tests/test_rl_noise.py -q -p no:cacheprovider --tb=short
-python -m pytest tests/test_train_supervised.py -q -p no:cacheprovider --tb=short
-python -m rnn_sysid.train_pg --seeds 0-1 --batch 1024 --total-steps 6e9 --lr 1e-3 --bench 2 --eval-every 10
-python -m rnn_sysid.train_pg --seeds 0-1 --batch 2048 --total-steps 6e9 --lr 1e-3 --bench 2 --eval-every 10

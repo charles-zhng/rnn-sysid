@@ -1,9 +1,0 @@
--m rnn_sysid.train_supervised --task codol --regime base --seeds 100-107 --updates 15000 --eval-every 100 --ckpt-every 1000 --batch 256 --lr 1e-3 --trial-clip 10 --codol-init project --delay 1
--m rnn_sysid.train_variants --task codol --regime base --entropy-final 0 --codol-init project --total-steps 6000000000 --delay 1 --seed 100 --regime-suffix=-ent4x --ppo ent_coef=0.02 entropy_final=0.004
--m rnn_sysid.train_variants --task codol --regime base --entropy-final 0 --codol-init project --total-steps 6000000000 --delay 1 --seed 101 --regime-suffix=-ent4x --ppo ent_coef=0.02 entropy_final=0.004
--m rnn_sysid.train_variants --task codol --regime base --entropy-final 0 --codol-init project --total-steps 6000000000 --delay 1 --seed 102 --regime-suffix=-ent4x --ppo ent_coef=0.02 entropy_final=0.004
--m rnn_sysid.train_variants --task codol --regime base --entropy-final 0 --codol-init project --total-steps 6000000000 --delay 1 --seed 103 --regime-suffix=-ent4x --ppo ent_coef=0.02 entropy_final=0.004
--m rnn_sysid.train_variants --task codol --regime base --entropy-final 0 --codol-init project --total-steps 6000000000 --delay 1 --seed 104 --regime-suffix=-ent4x --ppo ent_coef=0.02 entropy_final=0.004
--m rnn_sysid.train_variants --task codol --regime base --entropy-final 0 --codol-init project --total-steps 6000000000 --delay 1 --seed 105 --regime-suffix=-ent4x --ppo ent_coef=0.02 entropy_final=0.004
--m rnn_sysid.train_variants --task codol --regime base --entropy-final 0 --codol-init project --total-steps 6000000000 --delay 1 --seed 106 --regime-suffix=-ent4x --ppo ent_coef=0.02 entropy_final=0.004
--m rnn_sysid.train_variants --task codol --regime base --entropy-final 0 --codol-init project --total-steps 6000000000 --delay 1 --seed 107 --regime-suffix=-ent4x --ppo ent_coef=0.02 entropy_final=0.004

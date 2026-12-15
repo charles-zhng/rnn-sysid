@@ -37,7 +37,8 @@ Run JAX on a GPU node (`python -m pytest tests` for the test suite).
 - `report/` — `codol_compare.py` (the four measurements: feedback filter, push response, activity patterns, DSA),
   `codol_percent.py`, and `paper_figs/` (one script per figure; each docstring lists its input files and the
   scripts that produce them).
-- `jobs/` — SLURM scripts and task lists (one line of trainer arguments per array task).
+- `paper_commands.txt` — every command to reproduce the paper, in order: training (exact arguments of each network
+  used), evaluation and measurements, analyses, figures.
 
 ## Paper figures → scripts
 | paper | script |
@@ -49,7 +50,5 @@ Run JAX on a GPU node (`python -m pytest tests` for the test suite).
 | Section 4.4 (sensory noise) | `scripts/exp57_sensory_noise.py` → `report/paper_figs/fig3_sensory_noise.py` |
 | Fig 6 (equal-settings pilot) | `report/exp54_ckpt.py` → `report/paper_figs/fig6_equal_settings.py` |
 
-Each figure script's docstring lists the result files it reads and the scripts that produce them. Typical pipeline:
-train with `jobs/arm_tasks.sbatch` (or `jobs/ppo_vmap_train.sbatch`) and a `jobs/tasks_*.txt` file (one line of trainer
-arguments per array task) → evaluate and record with the experiment script's `measure` stage → `analyze` → figure
-script. SLURM scripts use `YOUR_ACCOUNT` and `${SCRATCH_DIR:-$PWD/scratch}` placeholders; set them for your cluster.
+Each figure script's docstring lists the result files it reads and the scripts that produce them. Run the steps in
+`paper_commands.txt` in order.
