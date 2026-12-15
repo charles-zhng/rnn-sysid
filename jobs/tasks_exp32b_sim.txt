@@ -1,8 +1,0 @@
-experiments/exp5_discrimination.py --stage sim --size 64 --regime lowprop-g1 --seed 0
-experiments/exp5_discrimination.py --stage sim --size 64 --regime lowprop-g1 --seed 1
-experiments/exp5_discrimination.py --stage sim --size 64 --regime lowprop-g1 --seed 2
-experiments/exp5_discrimination.py --stage sim --size 64 --regime lowprop-g1 --seed 3
-experiments/exp5_discrimination.py --stage sim --size 64 --regime lowprop-g1 --seed 4
-experiments/exp5_discrimination.py --stage sim --size 64 --regime lowprop-g1 --seed 5
-experiments/exp5_discrimination.py --stage sim --size 64 --regime lowprop-g1 --seed 6
-experiments/exp5_discrimination.py --stage sim --size 64 --regime lowprop-g1 --seed 7

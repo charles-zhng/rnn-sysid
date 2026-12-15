@@ -1,6 +1,0 @@
--m rnn_sysid.train_variants --hidden 64 --regime base --activity-cost 0.001 --seed 0
--m rnn_sysid.train_variants --hidden 64 --regime base --activity-cost 0.001 --seed 1
--m rnn_sysid.train_variants --hidden 64 --regime base --activity-cost 0.001 --seed 2
--m rnn_sysid.train_variants --hidden 64 --regime base --activity-cost 0.1 --seed 0
--m rnn_sysid.train_variants --hidden 64 --regime base --activity-cost 0.1 --seed 1
--m rnn_sysid.train_variants --hidden 64 --regime base --activity-cost 0.1 --seed 2

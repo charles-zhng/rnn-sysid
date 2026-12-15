@@ -1,1 +1,0 @@
-experiments/exp10_transfer.py --size 256 --regime lowfb --seed 21

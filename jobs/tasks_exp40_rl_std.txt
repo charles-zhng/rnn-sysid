@@ -1,4 +1,0 @@
-scripts/exp40_rl_warmstart.py 2link_muscle_mn__gru64__codol-sl__s0 --task codol --regime base --total-steps 3000000000 --entropy-final 0 --ppo entropy_final=0.001 --codol-init project --seed 0 --tag _x40w-std
-scripts/exp40_rl_warmstart.py 2link_muscle_mn__gru64__codol-sl__s1 --task codol --regime base --total-steps 3000000000 --entropy-final 0 --ppo entropy_final=0.001 --codol-init project --seed 1 --tag _x40w-std
-scripts/exp40_rl_warmstart.py 2link_muscle_mn__gru64__codol-sl__s2 --task codol --regime base --total-steps 3000000000 --entropy-final 0 --ppo entropy_final=0.001 --codol-init project --seed 2 --tag _x40w-std
-scripts/exp40_rl_warmstart.py 2link_muscle_mn__gru64__codol-sl__s3 --task codol --regime base --total-steps 3000000000 --entropy-final 0 --ppo entropy_final=0.001 --codol-init project --seed 3 --tag _x40w-std

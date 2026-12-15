@@ -1,1 +1,0 @@
-experiments/exp8_outputnull.py --stage sim --size 64 --seed 2

@@ -1,5 +1,0 @@
-Metadata-Version: 2.4
-Name: rnn-sysid
-Version: 0.1.0
-Summary: Identifying neural motor controllers: probes, IV, and controller-body decomposition
-Requires-Python: <3.12,>=3.11

@@ -1,6 +1,0 @@
-experiments/exp2_arm.py --size 64 --seed 0 --n-trials 1000
-experiments/exp2_arm.py --size 64 --seed 1 --n-trials 1000
-experiments/exp2_arm.py --size 64 --seed 2 --n-trials 1000
-experiments/exp2_arm.py --size 256 --seed 20 --n-trials 1000
-experiments/exp2_arm.py --size 256 --seed 21 --n-trials 1000
-experiments/exp2_arm.py --size 256 --seed 22 --n-trials 1000

@@ -1,9 +1,0 @@
--m rnn_sysid.train_variants --hidden 64 --regime base --recurrent-gain 0.25 --seed 0
--m rnn_sysid.train_variants --hidden 64 --regime base --recurrent-gain 0.25 --seed 1
--m rnn_sysid.train_variants --hidden 64 --regime base --recurrent-gain 0.25 --seed 2
--m rnn_sysid.train_variants --hidden 64 --regime base --recurrent-gain 0.25 --seed 3
--m rnn_sysid.train_variants --hidden 64 --regime base --activity-derivative-cost 1.0 --seed 0
--m rnn_sysid.train_variants --hidden 64 --regime base --activity-derivative-cost 1.0 --seed 1
--m rnn_sysid.train_variants --hidden 64 --regime base --activity-derivative-cost 1.0 --seed 2
--m rnn_sysid.train_variants --hidden 64 --regime base --activity-derivative-cost 1.0 --seed 3
--m rnn_sysid.train_variants --hidden 64 --regime base --seed 3

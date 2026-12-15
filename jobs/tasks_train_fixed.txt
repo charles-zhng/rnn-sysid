@@ -1,4 +1,0 @@
--m rnn_sysid.train_variants --hidden 64 --regime base --fixed-timing --seed 0
--m rnn_sysid.train_variants --hidden 64 --regime base --fixed-timing --seed 1
--m rnn_sysid.train_variants --hidden 64 --regime base --fixed-timing --seed 2
--m rnn_sysid.train_variants --hidden 64 --regime base --fixed-timing --seed 3

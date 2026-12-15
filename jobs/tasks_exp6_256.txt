@@ -1,3 +1,0 @@
-experiments/exp6_timevarying.py --size 256 --regime base --seed 20
-experiments/exp6_timevarying.py --size 256 --regime lowfb --seed 20
-experiments/exp6_timevarying.py --size 256 --regime highfb --seed 20
