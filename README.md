@@ -1,6 +1,6 @@
 # rnn-sysid: RL vs supervised motor controllers
 
-Code for the paper "Reinforcement Learning vs. Supervised Motor Controllers: Identifiability Under Sensorimotor
+Code for Neuro 240 project "Reinforcement Learning vs. Supervised Motor Controllers: Identifiability Under Sensorimotor
 Mismatch and Algorithmic Origins". GRU-64 networks control a
 two-joint, six-muscle arm (MotorNet-style, simulated in MJX) on random reaches after Codol et al.; RL networks are
 trained with recurrent PPO (brax), supervised networks with backpropagation through the arm.
