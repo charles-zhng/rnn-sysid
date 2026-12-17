@@ -1,4 +1,4 @@
-"""Codol-task 16-seed sets (plain Python 3.6, no numpy; safe on the login node): per cell, mean [min, max] over seeds
+"""Codol-task 16-seed sets (plain Python 3.6, no numpy): per cell, mean [min, max] over seeds
 0-15 of the measures in <run_dir>/codol_eval.json (scripts/codol_pilot_eval.py), the count of networks that solve
 the task, and every network that fails.
 

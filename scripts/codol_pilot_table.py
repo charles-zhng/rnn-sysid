@@ -1,4 +1,4 @@
-"""Codol-task pilot table (plain Python 3.6, no numpy; safe on the login node): mean [min, max] over seeds 0-3 of
+"""Codol-task pilot table (plain Python 3.6, no numpy): mean [min, max] over seeds 0-3 of
 each measure in <run_dir>/codol_eval.json (written by scripts/codol_pilot_eval.py), one table per initialization.
 
     python3 scripts/codol_pilot_table.py

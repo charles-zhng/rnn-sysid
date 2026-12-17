@@ -15,7 +15,7 @@ distance over pairs of different seeds to the 16 `codol-sl` / 16 `codol` network
 (pos - pos_sup) / (pos_rl - pos_sup) with the reference sets' own positions. Per network: the same rule restricted to
 that network's pairs. Pilot positions come from results/motornet/exp54/fig6_positions.json (report/exp54_ckpt.py).
 
-    python report/paper_figs/fig6_equal_settings.py      (run through SLURM; the venv Python hangs on the login node)
+    python report/paper_figs/fig6_equal_settings.py
 """
 from __future__ import annotations
 

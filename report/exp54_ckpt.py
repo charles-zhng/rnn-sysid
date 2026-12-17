@@ -42,7 +42,7 @@ import codol_ladder_checkpoints as clc  # noqa: E402
 from codol_ladder import c2, cc  # noqa: E402
 
 OUT = ROOT / "results/motornet/exp54"
-MEAS = OUT / "measure"            # final networks (jobs/exp54_eval.sbatch)
+MEAS = OUT / "measure"            # final networks (measured by scripts/codol_measure.py)
 WORK = OUT / "ckpt"               # checkpoints (this script)
 RUNS = WORK / "runs"
 OUT_JSON = OUT / "fig6_positions.json"

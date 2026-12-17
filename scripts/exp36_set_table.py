@@ -1,4 +1,4 @@
-"""exp_36 set table (plain Python 3.6, no numpy; safe on the login node): common test + push test + training-curve
+"""exp_36 set table (plain Python 3.6, no numpy): common test + push test + training-curve
 plateau for a set of networks, with a pass/fail per network.
 
 Pass = all three:

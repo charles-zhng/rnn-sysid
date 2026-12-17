@@ -10,7 +10,7 @@ same arm (or the altered arm), candidate = first nominal recording; same-seed pa
   RL to supervised               test rl:base -> cand sl:base, pooled with test sl:base -> cand rl:base
 Checks that the nearest candidate implied by the noise rows reproduces results/motornet/exp36/noise_rl_or_sl.json.
 Writes results/motornet/exp36/noise_distances.{json,npz} and report/exp36_figs/noise_distances.{pdf,png}.
-  sbatch jobs/py_cpu.sbatch report/exp36_noise_distances.py
+  python report/exp36_noise_distances.py
 """
 from __future__ import annotations
 

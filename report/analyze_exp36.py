@@ -14,7 +14,7 @@ run name). Examples:
   python report/analyze_exp36.py --name noise_rl_or_sl --test sl:base-noise:0-15 --cand rl:base:0-15 sl:base:0-15 \
       --label algorithm --assigned-to rl --title Supervised_networks_trained_under_command_noise
 --assigned-to GROUP scores the percent of test networks assigned to GROUP instead of to their own group; underscores
-in --title become spaces (spaces cannot pass through the sbatch ARGS variable).
+in --title become spaces (some shells split arguments on spaces).
 Writes results/motornet/exp36/<name>.json and report/exp36_figs/<name>.{pdf,png}.
 """
 from __future__ import annotations

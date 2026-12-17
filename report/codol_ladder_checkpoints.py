@@ -19,7 +19,7 @@ fb_filter -> results/motornet/codol/ladder_checkpoints_project.json, report/exp4
 
 exp_46 (--set long): the critic-as-baseline learner trained for 48e9 env steps (`codol-fs0.2-a2c-lam1-48e9`), at the
 saved checkpoints nearest the env steps LONG_TARGETS plus the final run (no reference values to assert; the final
-run is measured by jobs/codol_measure.sbatch first). Same reference sets, rule and work folder. Writes
+run is measured by scripts/codol_measure.py first). Same reference sets, rule and work folder. Writes
 results/motornet/codol/critic_long_project.json (with the no-critic and 6e9 critic-as-baseline lines copied from
 ladder_checkpoints_project.json) and report/exp46_figs/critic_long_project.png (x = env steps).
     python report/codol_ladder_checkpoints.py --set long --stage gpu|cpu [--replot]

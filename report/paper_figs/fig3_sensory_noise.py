@@ -12,7 +12,7 @@ Panels
 
 Position: as report/paper_figs/fig3.py (0 = the supervised model set, 1 = the RL model set; 95 % bootstrap over the
 group's 16 networks).
-    python report/paper_figs/fig3_sensory_noise.py      (through SLURM; the venv Python hangs on the login node)
+    python report/paper_figs/fig3_sensory_noise.py
 """
 from __future__ import annotations
 

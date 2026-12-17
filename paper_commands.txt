@@ -142,6 +142,14 @@ python scripts/codol_measure.py --cells codol-sn0.05-sl,codol-sn0.07-sl,codol-sn
 python scripts/exp57_sensory_noise.py analyze --levels 0.05,0.07,0.09
 #
 # Fig 6: equal-settings pilot (positions at checkpoints along training)
+# final networks of each cell (seeds 0-1): test reward, reward at every 2,002,780,160 steps, recordings
+CK=checkpoints/motornet/2link_muscle_mn/codol_reach
+for CELL in codol-fs0.2-pglin-eq48e9 codol-fs0.2-pgcritic-eq48e9 codol-fs0.2-a2c-eq48e9 codol-fs0.2-noclip-eq48e9 codol-fs0.2-eq48e9; do
+  RUNS="$CK/2link_muscle_mn__gru64__${CELL}__s0 $CK/2link_muscle_mn__gru64__${CELL}__s1"
+  python scripts/codol_pilot_eval.py $RUNS
+  python scripts/codol_ckpt_curve.py 2002780160 $RUNS
+  JAX_DEFAULT_MATMUL_PRECISION=highest python scripts/codol_measure.py --cells $CELL --seeds 0-1 --out results/motornet/exp54/measure
+done
 python report/exp54_ckpt.py --stage gpu --cells codol-fs0.2-pglin-eq48e9,codol-fs0.2-pgcritic-eq48e9,codol-fs0.2-a2c-eq48e9,codol-fs0.2-noclip-eq48e9,codol-fs0.2-eq48e9
 python report/exp54_ckpt.py --stage cpu
 

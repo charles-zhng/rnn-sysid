@@ -75,7 +75,7 @@ def main():
     a = ap.parse_args()
     if a.replot:
         return figure(json.loads((RES / "ladder_project.json").read_text()))
-    rungs = a.rungs.replace(":", ",").split(",")   # ":" also separates (sbatch --export splits on commas)
+    rungs = a.rungs.replace(":", ",").split(",")   # ":" also separates rungs
     npz = np.load(RES / "distances_project.npz")
     comp = json.loads((RES / "compare_project.json").read_text())
     ref2 = json.loads((RES / "compare_2x2_project.json").read_text())

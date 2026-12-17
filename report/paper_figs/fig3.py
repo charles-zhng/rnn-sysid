@@ -35,7 +35,7 @@ interquartile range over the 16 networks.
 
 To add a learner to panel B, append one entry to LEARNERS.
 
-    python report/paper_figs/fig3.py      (run through SLURM; the venv Python hangs on the login node)
+    python report/paper_figs/fig3.py
 """
 from __future__ import annotations
 
